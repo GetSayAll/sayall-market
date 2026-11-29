@@ -112,6 +112,14 @@
 
 [在 MakerWorld 查看](https://makerworld.com.cn/models/2947087?appSharePlatform=sayall.app)
 
+### 3D 打印双遥控器鹅卵石底座
+
+原始页面标注可同时放置谷歌 TV 遥控器与小米遥控器，两只遥控器均后仰 6°；底座采用圆润石形外观，尺寸约 60 × 56 × 27 mm。
+
+![3D 打印双遥控器鹅卵石底座的实物预览](https://makerworld.bblmw.cn/makerworld/model/CN3d06aeb26be8a4/design/867a4ca399ec871c.jpg?x-oss-process=image/resize,w_1000/format,webp/ignore-error,1)
+
+[在 MakerWorld 查看](https://makerworld.com.cn/zh/models/3359166-gu-ge-tv-xiao-mi-shuang-yao-kong-qi-e-luan-shi-di?appSharePlatform=sayall.app#profileId-3974506)
+
 ## 公开边界
 
 - 这里只做外部页面索引，不复制模型文件、图片或页面正文；
