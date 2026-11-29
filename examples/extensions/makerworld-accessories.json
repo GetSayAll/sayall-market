@@ -209,6 +209,22 @@
       "imageAltEn": "Preview of the 3D-printed brick-phone shell",
       "imageWidth": 1000,
       "imageHeight": 1333
+    },
+    {
+      "id": "pebble-dual-remote-base",
+      "title": "3D 打印双遥控器鹅卵石底座",
+      "titleEn": "3D-printed pebble dual-remote base",
+      "description": "原始页面标注可同时放置谷歌 TV 遥控器与小米遥控器，两只遥控器均后仰 6°；底座采用圆润石形外观，尺寸约 60 × 56 × 27 mm。",
+      "descriptionEn": "A pebble-shaped base that holds a Google TV remote in front and a Xiaomi remote behind, both tilted back 6 degrees.",
+      "type": "底座",
+      "typeEn": "Base",
+      "addedAt": "2026-11-29",
+      "url": "https://makerworld.com.cn/zh/models/3359166-gu-ge-tv-xiao-mi-shuang-yao-kong-qi-e-luan-shi-di?appSharePlatform=sayall.app#profileId-3974506",
+      "imageUrl": "https://makerworld.bblmw.cn/makerworld/model/CN3d06aeb26be8a4/design/867a4ca399ec871c.jpg?x-oss-process=image/resize,w_1000/format,webp/ignore-error,1",
+      "imageAlt": "3D 打印双遥控器鹅卵石底座的实物预览",
+      "imageAltEn": "Preview of the 3D-printed pebble dual-remote base",
+      "imageWidth": 1000,
+      "imageHeight": 1334
     }
   ]
 }
