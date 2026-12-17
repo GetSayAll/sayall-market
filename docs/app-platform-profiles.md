@@ -57,8 +57,8 @@ Windows 下载文件采用 `<app>-windows-v0.1.0.sayall`，与 macOS 的 `<app>-
 
 格式和转换规则来自 Windows 端最新代码：
 
-- 公开宿主：`GetSayAll/remote-mic-app-windows`，`origin/main` 提交 `be87e62`（2026-12-01），Tauri 版本 `1.9.13`。
-- 私有实现：`GetSayAll/sayall-private-platform`，`origin/main` 提交 `37c8407`（2026-12-01）；`packages/windows-button-profiles` 相较本地检出无差异。
+- 公开宿主：`GetSayAll/remote-mic-app-windows`，`origin/main` 提交 `6b365d2a`（2026-12-17），Tauri 版本 `1.9.95`。
+- 私有实现：`GetSayAll/sayall-private-platform`，`origin/main` 提交 `90f49a05`（2026-12-17）。
 - 格式规则：Windows 私有组件中的 `.sayall` 兼容合同，以及本仓库的[首版文件格式与兼容规则](portable-transfer-standard.html)。
 
 键值来源按优先级：Windows 官方帮助 > Windows 私有实现中的实测值 > macOS 方案的机械转换。机械转换规则为 `command → control`、`option → alt`（文件内仍写 `option`，导入器转换），主键优先用 `keyLabel`。
@@ -106,7 +106,7 @@ Chrome 方案有返回键单击和长按两条绑定，所以显示「11 个按�
 5. 保存后选择方案并按需要开启前台自动应用。
 6. 用实体 RC001 / RC003 与目标 Windows App 逐键验收，再决定是否作为官方兼容内容发布。
 
-最新公开 Windows 安装包为 [v1.9.7 x64 setup](https://github.com/GetSayAll/remote-mic-app-windows/releases/download/v1.9.7/SayAll-Windows-1.9.7-x64-setup.exe)。该公开版本不包含私有键位方案 UI。私有构建的真机与出包验收仍未完成。
+当前公开 Windows 安装包为 [v1.9.95 x64 setup](https://github.com/GetSayAll/remote-mic-app-windows/releases/download/v1.9.95/SayAll-Windows-1.9.95-x64-setup.exe)。键位方案是 Plus 私有组件能力；若所用公开安装包未启用该组件，需改用包含私有 `windows-button-profiles` 的构建。私有构建的真机与出包验收仍未完成。
 
 ## F 验证边界
 
