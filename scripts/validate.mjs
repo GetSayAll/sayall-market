@@ -286,10 +286,10 @@ for (const [schemaType, files, destination] of [
       if (schemaType === 'buttonProfile') {
         const declaredPlatform = content.extensions?.['app.sayall:platform']?.platform;
         const fileName = path.basename(filePath);
-        let expectedPlatforms = null;
-        if (fileName.endsWith('-mac.sayall') || /-mac-v\d+\.\d+\.\d+\.sayall$/.test(fileName)) expectedPlatforms = ['macOS'];
-        else if (fileName.endsWith('-windows.sayall') || /-windows-v\d+\.\d+\.\d+\.sayall$/.test(fileName)) expectedPlatforms = ['Windows', 'windows'];
-        if (expectedPlatforms && !expectedPlatforms.includes(declaredPlatform)) {
+        let expectedPlatform = null;
+        if (fileName.endsWith('-mac.sayall') || /-mac-v\d+\.\d+\.\d+\.sayall$/.test(fileName)) expectedPlatform = 'macos';
+        else if (fileName.endsWith('-windows.sayall') || /-windows-v\d+\.\d+\.\d+\.sayall$/.test(fileName)) expectedPlatform = 'windows';
+        if (expectedPlatform && expectedPlatform !== String(declaredPlatform).toLowerCase()) {
           errors.push(`${relativePath(filePath)}: 文件名平台与扩展平台不一致`);
         }
       }

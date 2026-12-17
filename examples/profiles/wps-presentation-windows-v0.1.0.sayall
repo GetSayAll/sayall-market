@@ -110,7 +110,7 @@
       {
         "id": "wps-presentation.home-start",
         "displayName": "从头放映",
-        "keyCode": 114,
+        "keyCode": 96,
         "keyLabel": "F5",
         "modifiers": []
       },

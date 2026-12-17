@@ -51,17 +51,16 @@ Windows 下载文件采用 `<app>-windows-v0.1.0.sayall`，与 macOS 的 `<app>-
 | Qoder | [查看方案源文件](../examples/profiles/qoder-windows-v0.1.0.sayall) | [下载 Draft `.sayall`](../examples/profiles/qoder-windows-v0.1.0.sayall) | 预设 `qoder` |
 | DeepSeek Harness | [查看方案源文件](../examples/profiles/deepseek-harness-windows-v0.1.0.sayall) | [下载 Draft `.sayall`](../examples/profiles/deepseek-harness-windows-v0.1.0.sayall) | 预设 `deepseek` |
 
-除 cmux 外，Windows 方案通过 `app.sayall:windows.preset` 声明目标 App。Windows 导入器优先读取该字段并关联对应预设。cmux 无官方 Windows 桌面版，导入后仍需手动选择目标程序。
+除 cmux 外，Windows 方案通过 `app.sayall:windows.preset` 声明 Windows App 预设 ID。支持该字段的 Windows 构建会优先按它关联目标 App；当前公开安装包的导入器还不读取该字段，会按 Bundle ID 回退关联（Chrome、微信、网易云音乐可自动关联，其余方案需在导入预览中手动选择目标 App）。cmux 无官方 Windows 桌面版，导入后仍需手动选择目标程序。
 
 ## B Windows 方案依据
 
-格式和转换规则来自 Windows 端最新代码：
+格式和转换规则依据 Windows 端现有实现：
 
-- 公开宿主：`GetSayAll/remote-mic-app-windows`，`origin/main` 提交 `6b365d2a`（2026-12-17），Tauri 版本 `1.9.95`。
-- 私有实现：`GetSayAll/sayall-private-platform`，`origin/main` 提交 `90f49a05`（2026-12-17）。
-- 格式规则：Windows 私有组件中的 `.sayall` 兼容合同，以及本仓库的[首版文件格式与兼容规则](portable-transfer-standard.html)。
+- Windows 端公开代码：`GetSayAll/remote-mic-app-windows`，版本 `1.9.95`。
+- 格式规则：Windows 端 `.sayall` 导入兼容规则，以及本仓库的[首版文件格式与兼容规则](portable-transfer-standard.html)。
 
-键值来源按优先级：Windows 官方帮助 > Windows 私有实现中的实测值 > macOS 方案的机械转换。机械转换规则为 `command → control`、`option → alt`（文件内仍写 `option`，导入器转换），主键优先用 `keyLabel`。
+键值来源按优先级：Windows 官方帮助 > Windows 端实测值 > macOS 方案的机械转换。机械转换规则为 `command → control`、`option → alt`（文件内仍写 `option`，导入器转换），主键优先用 `keyLabel`。
 
 已采用的官方或实测值：
 
@@ -72,7 +71,7 @@ Windows 下载文件采用 `<app>-windows-v0.1.0.sayall`，与 macOS 的 `<app>-
 - [微信 Windows 快捷键资料](https://www.weibo.com/ttarticle/p/show?id=2309404660958838358282)：`Ctrl+Alt+W` 显示 / 隐藏窗口。
 - [抖音 Windows 快捷键页](https://www.douyin.com/jientuan?tab=shortcut)：`Shift+Q` 关闭当前页。
 - [WPS 会员功能页](https://www.wps.cn/premium/features)：`F5` 放映、`B` 黑屏。
-- 网易云音乐 Windows 实测值来自私有组件 README：OK / 左 / 右采用 `Ctrl+P`、`Ctrl+←`、`Ctrl+→`。
+- 网易云音乐 Windows 实测值：OK / 左 / 右采用 `Ctrl+P`、`Ctrl+←`、`Ctrl+→`。
 
 没有可靠 Windows 依据的项按 macOS 方案机械转换，并在方案里用「近似，待验」标注。这些标注不是官方兼容声明。
 
@@ -82,7 +81,7 @@ Windows 下载文件采用 `<app>-windows-v0.1.0.sayall`，与 macOS 的 `<app>-
 
 - `format: sayall-transfer`、`schemaVersion: 1.0`、`type: buttonProfile`、`exportPurpose: share`。
 - `extensions.app.sayall:platform.platform` 为 `windows`，让导入预览识别为原生 Windows 来源。
-- `extensions.app.sayall:windows.preset` 声明 Windows App 预设 ID；导入器优先读取它，Mac Bundle ID 仅作回退和来源说明。
+- `extensions.app.sayall:windows.preset` 声明 Windows App 预设 ID；支持该字段的 Windows 构建会优先读取它，Mac Bundle ID 仅作回退和来源说明。
 - `requirements.minimumRemoteMicVersion` 为 `1.9.13`。
 - `keyLabel` 只用 Windows 导入器支持的值。macOS 的 `[`、`]`、`.` 不在支持集合内，已换成 `PageUp`、`PageDown`、`Tab`、`Escape` 等可用键，并标注待验。
 - `keyCode` 只保留格式兼容值，Windows 导入器不按它执行。
@@ -99,14 +98,16 @@ Chrome 方案有返回键单击和长按两条绑定，所以显示「11 个按�
 
 ## E 在 Windows 导入
 
-1. 使用包含私有 `windows-button-profiles` 组件的 Windows 构建。键位方案是 Plus 能力，公开构建不显示入口。
+键位方案为 Plus 功能；以下步骤适用于带「键位方案」入口的 Windows 版本。当前公开安装包是否已提供该入口，以安装后的实际界面为准。
+
+1. 更新到提供「键位方案」入口的 Windows 版无线麦SayAll.app。
 2. 下载本页 Windows Draft `.sayall` 文件。
 3. 打开无线麦SayAll.app 的「键位方案」，选择导入。
 4. 在预览中确认来源平台为 Windows、App 关联、按键与动作无误。
 5. 保存后选择方案并按需要开启前台自动应用。
-6. 用实体 RC001 / RC003 与目标 Windows App 逐键验收，再决定是否作为官方兼容内容发布。
+6. 用实体小米遥控器 2 Pro（RC003）与目标 Windows App 逐键验收，再决定是否作为官方兼容内容发布。
 
-当前公开 Windows 安装包为 [v1.9.95 x64 setup](https://github.com/GetSayAll/remote-mic-app-windows/releases/download/v1.9.95/SayAll-Windows-1.9.95-x64-setup.exe)。键位方案是 Plus 私有组件能力；若所用公开安装包未启用该组件，需改用包含私有 `windows-button-profiles` 的构建。私有构建的真机与出包验收仍未完成。
+当前公开 Windows 安装包为 [v1.9.95 x64 setup](https://github.com/GetSayAll/remote-mic-app-windows/releases/download/v1.9.95/SayAll-Windows-1.9.95-x64-setup.exe)。Windows 方案的真机验收与正式发布仍未完成。
 
 ## F 验证边界
 

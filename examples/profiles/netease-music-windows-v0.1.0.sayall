@@ -117,15 +117,6 @@
         "modifiers": []
       },
       {
-        "id": "com.getsayall.candidate.netease-music-windows.hide",
-        "displayName": "隐藏窗口",
-        "keyCode": 4,
-        "keyLabel": "H",
-        "modifiers": [
-          "control"
-        ]
-      },
-      {
         "id": "com.getsayall.candidate.netease-music-windows.play-pause",
         "displayName": "播放 / 暂停",
         "keyCode": 35,
