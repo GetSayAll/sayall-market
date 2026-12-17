@@ -1,0 +1,168 @@
+{
+  "format": "sayall-transfer",
+  "website": "https://sayall.app/market/",
+  "github": "https://github.com/GetSayAll/sayall-market",
+  "packageID": "com.getsayall.candidate.deepseek-harness-windows",
+  "version": "0.1.0",
+  "exportPurpose": "share",
+  "schemaVersion": "1.0",
+  "type": "buttonProfile",
+  "profile": {
+    "id": "com.getsayall.candidate.deepseek-harness-windows",
+    "name": "DeepSeek Harness",
+    "remoteModel": "xiaomi-remote-2-pro",
+    "mode": "automatic",
+    "applicationBundleIdentifiers": [
+      "com.deepseek.dsh"
+    ],
+    "bindings": [
+      {
+        "controlID": "up",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.deepseek-harness-windows.up"
+        }
+      },
+      {
+        "controlID": "down",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.deepseek-harness-windows.down"
+        }
+      },
+      {
+        "controlID": "left",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.deepseek-harness-windows.session-switch"
+        }
+      },
+      {
+        "controlID": "right",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.deepseek-harness-windows.session-switch"
+        }
+      },
+      {
+        "controlID": "ok",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.deepseek-harness-windows.ok"
+        }
+      },
+      {
+        "controlID": "back",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.deepseek-harness-windows.back"
+        }
+      },
+      {
+        "controlID": "home",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "disabled"
+        }
+      },
+      {
+        "controlID": "volume-up",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "host",
+          "actionID": "pageUp"
+        }
+      },
+      {
+        "controlID": "volume-down",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "host",
+          "actionID": "pageDown"
+        }
+      },
+      {
+        "controlID": "power",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.deepseek-harness-windows.power"
+        }
+      }
+    ]
+  },
+  "dependencies": {
+    "macros": [],
+    "shortcuts": [
+      {
+        "id": "com.getsayall.candidate.deepseek-harness-windows.up",
+        "displayName": "运行中插话",
+        "keyCode": 36,
+        "keyLabel": "Return",
+        "modifiers": [
+          "control"
+        ]
+      },
+      {
+        "id": "com.getsayall.candidate.deepseek-harness-windows.session-switch",
+        "displayName": "会话快速切换",
+        "keyCode": 40,
+        "keyLabel": "K",
+        "modifiers": [
+          "control"
+        ]
+      },
+      {
+        "id": "com.getsayall.candidate.deepseek-harness-windows.down",
+        "displayName": "查找会话内容",
+        "keyCode": 3,
+        "keyLabel": "F",
+        "modifiers": [
+          "control"
+        ]
+      },
+      {
+        "id": "com.getsayall.candidate.deepseek-harness-windows.ok",
+        "displayName": "回车 / 发送",
+        "keyCode": 36,
+        "keyLabel": "Return",
+        "modifiers": []
+      },
+      {
+        "id": "com.getsayall.candidate.deepseek-harness-windows.back",
+        "displayName": "删除字符",
+        "keyCode": 51,
+        "keyLabel": "Backspace",
+        "modifiers": []
+      },
+      {
+        "id": "com.getsayall.candidate.deepseek-harness-windows.power",
+        "displayName": "停止当前任务（近似，待验）",
+        "keyCode": 53,
+        "keyLabel": "Escape",
+        "modifiers": []
+      }
+    ],
+    "focusTargets": [],
+    "applications": []
+  },
+  "requirements": {
+    "minimumRemoteMicVersion": "1.9.13",
+    "minimumReaderVersion": "1.0",
+    "capabilities": []
+  },
+  "extensions": {
+    "app.sayall:platform": {
+      "platform": "windows"
+    },
+    "app.sayall:windows": {
+      "preset": "deepseek"
+    }
+  }
+}

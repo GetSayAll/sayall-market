@@ -1,0 +1,180 @@
+{
+  "format": "sayall-transfer",
+  "website": "https://sayall.app/market/",
+  "github": "https://github.com/GetSayAll/sayall-market",
+  "packageID": "com.getsayall.candidate.wechat-windows",
+  "version": "0.1.0",
+  "exportPurpose": "share",
+  "schemaVersion": "1.0",
+  "type": "buttonProfile",
+  "profile": {
+    "id": "com.getsayall.candidate.wechat-windows",
+    "name": "微信",
+    "remoteModel": "xiaomi-remote-2-pro",
+    "mode": "automatic",
+    "applicationBundleIdentifiers": [
+      "com.tencent.xinWeChat"
+    ],
+    "bindings": [
+      {
+        "controlID": "up",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.wechat-windows.up"
+        }
+      },
+      {
+        "controlID": "down",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.wechat-windows.down"
+        }
+      },
+      {
+        "controlID": "left",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.wechat-windows.left"
+        }
+      },
+      {
+        "controlID": "right",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.wechat-windows.right"
+        }
+      },
+      {
+        "controlID": "ok",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.wechat-windows.confirm"
+        }
+      },
+      {
+        "controlID": "back",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.wechat-windows.back"
+        }
+      },
+      {
+        "controlID": "home",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "disabled"
+        }
+      },
+      {
+        "controlID": "volume-up",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "host",
+          "actionID": "pageUp"
+        }
+      },
+      {
+        "controlID": "volume-down",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "host",
+          "actionID": "pageDown"
+        }
+      },
+      {
+        "controlID": "power",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.wechat-windows.power"
+        }
+      }
+    ],
+    "holdModes": {
+      "up": "repeatSingle",
+      "down": "repeatSingle",
+      "left": "repeatSingle",
+      "right": "repeatSingle"
+    }
+  },
+  "dependencies": {
+    "macros": [],
+    "shortcuts": [
+      {
+        "id": "com.getsayall.candidate.wechat-windows.up",
+        "displayName": "光标上移 / 列表上一项",
+        "keyCode": 126,
+        "keyLabel": "Up",
+        "modifiers": []
+      },
+      {
+        "id": "com.getsayall.candidate.wechat-windows.down",
+        "displayName": "光标下移 / 列表下一项",
+        "keyCode": 125,
+        "keyLabel": "Down",
+        "modifiers": []
+      },
+      {
+        "id": "com.getsayall.candidate.wechat-windows.left",
+        "displayName": "光标左移",
+        "keyCode": 123,
+        "keyLabel": "Left",
+        "modifiers": []
+      },
+      {
+        "id": "com.getsayall.candidate.wechat-windows.right",
+        "displayName": "光标右移",
+        "keyCode": 124,
+        "keyLabel": "Right",
+        "modifiers": []
+      },
+      {
+        "id": "com.getsayall.candidate.wechat-windows.back",
+        "displayName": "删除字符",
+        "keyCode": 51,
+        "keyLabel": "Backspace",
+        "modifiers": []
+      },
+      {
+        "id": "com.getsayall.candidate.wechat-windows.power",
+        "displayName": "显示 / 隐藏窗口",
+        "keyCode": 13,
+        "keyLabel": "W",
+        "modifiers": [
+          "control",
+          "option"
+        ]
+      },
+      {
+        "id": "com.getsayall.candidate.wechat-windows.confirm",
+        "displayName": "回车 / 确认",
+        "keyCode": 36,
+        "keyLabel": "Return",
+        "modifiers": []
+      }
+    ],
+    "focusTargets": [],
+    "applications": []
+  },
+  "requirements": {
+    "minimumRemoteMicVersion": "1.9.13",
+    "minimumReaderVersion": "1.0",
+    "capabilities": [
+      "buttonHoldModes"
+    ]
+  },
+  "extensions": {
+    "app.sayall:platform": {
+      "platform": "windows"
+    },
+    "app.sayall:windows": {
+      "preset": "wechat"
+    }
+  }
+}

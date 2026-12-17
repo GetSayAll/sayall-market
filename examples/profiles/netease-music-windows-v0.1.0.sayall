@@ -1,0 +1,172 @@
+{
+  "format": "sayall-transfer",
+  "website": "https://sayall.app/market/",
+  "github": "https://github.com/GetSayAll/sayall-market",
+  "packageID": "com.getsayall.candidate.netease-music-windows",
+  "version": "0.1.0",
+  "exportPurpose": "share",
+  "schemaVersion": "1.0",
+  "type": "buttonProfile",
+  "profile": {
+    "id": "com.getsayall.candidate.netease-music-windows",
+    "name": "网易云音乐",
+    "remoteModel": "xiaomi-remote-2-pro",
+    "mode": "automatic",
+    "applicationBundleIdentifiers": [
+      "com.netease.163music"
+    ],
+    "bindings": [
+      {
+        "controlID": "up",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.netease-music-windows.like"
+        }
+      },
+      {
+        "controlID": "down",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "disabled"
+        }
+      },
+      {
+        "controlID": "left",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.netease-music-windows.previous"
+        }
+      },
+      {
+        "controlID": "right",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.netease-music-windows.next"
+        }
+      },
+      {
+        "controlID": "ok",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.netease-music-windows.play-pause"
+        }
+      },
+      {
+        "controlID": "back",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.netease-music-windows.cancel"
+        }
+      },
+      {
+        "controlID": "home",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.netease-music-windows.like"
+        }
+      },
+      {
+        "controlID": "volume-up",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "host",
+          "actionID": "volumeUp"
+        }
+      },
+      {
+        "controlID": "volume-down",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "host",
+          "actionID": "volumeDown"
+        }
+      },
+      {
+        "controlID": "power",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "disabled"
+        }
+      }
+    ]
+  },
+  "dependencies": {
+    "macros": [],
+    "shortcuts": [
+      {
+        "id": "com.getsayall.candidate.netease-music-windows.like",
+        "displayName": "喜欢歌曲",
+        "keyCode": 37,
+        "keyLabel": "L",
+        "modifiers": [
+          "control",
+          "option"
+        ]
+      },
+      {
+        "id": "com.getsayall.candidate.netease-music-windows.cancel",
+        "displayName": "返回 / 取消",
+        "keyCode": 53,
+        "keyLabel": "Escape",
+        "modifiers": []
+      },
+      {
+        "id": "com.getsayall.candidate.netease-music-windows.hide",
+        "displayName": "隐藏窗口",
+        "keyCode": 4,
+        "keyLabel": "H",
+        "modifiers": [
+          "control"
+        ]
+      },
+      {
+        "id": "com.getsayall.candidate.netease-music-windows.play-pause",
+        "displayName": "播放 / 暂停",
+        "keyCode": 35,
+        "keyLabel": "P",
+        "modifiers": [
+          "control"
+        ]
+      },
+      {
+        "id": "com.getsayall.candidate.netease-music-windows.previous",
+        "displayName": "上一曲",
+        "keyCode": 123,
+        "keyLabel": "Left",
+        "modifiers": [
+          "control"
+        ]
+      },
+      {
+        "id": "com.getsayall.candidate.netease-music-windows.next",
+        "displayName": "下一曲",
+        "keyCode": 124,
+        "keyLabel": "Right",
+        "modifiers": [
+          "control"
+        ]
+      }
+    ],
+    "focusTargets": [],
+    "applications": []
+  },
+  "requirements": {
+    "minimumRemoteMicVersion": "1.9.13",
+    "minimumReaderVersion": "1.0",
+    "capabilities": []
+  },
+  "extensions": {
+    "app.sayall:platform": {
+      "platform": "windows"
+    },
+    "app.sayall:windows": {
+      "preset": "netease_music"
+    }
+  }
+}

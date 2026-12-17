@@ -128,6 +128,7 @@ Chrome 返回键长按依赖按住能力（buttonHoldModes），旧客户端会�
 
 Chrome 主页键使用 ⌘ ⇧ H 打开主页。
 关闭最后一个标签页时，Chrome 可能关闭窗口。
+12 个 App 均有基于 Windows 端最新代码编写的 Draft 方案，见 [分平台查看和下载](app-platform-profiles.md)。
 
 ## E 网易云音乐 · 第 8 套方案
 
