@@ -27,8 +27,10 @@ SayAll-Market 提供无线麦SayAll.app 的内置常用语目录：
 **[一键下载全部方案 ZIP](https://github.com/GetSayAll/sayall-market/releases/download/key-profiles-v1.0.14/sayall-key-profiles-v1.0.14.zip)**
 
 包含下方 12 套 App 方案和 Full Keyboard Access 方案。
-本轮方案只面向 macOS。仓库源文件写明 `macOS` 平台。
+这批量产方案只面向 macOS。仓库源文件写明 `macOS` 平台。
 本次下载集合为 v1.0.14。旧版附件保留原文件名和内容。
+
+12 个 App 均提供 Windows Draft 方案，可按平台查看和下载：[分平台查看和下载](docs/app-platform-profiles.md)。Windows 方案基于 Windows 端最新代码，未完成真机验收，不在这个 ZIP 中。
 
 下载后先解压，再按需导入其中的方案文件。
 方案文件以 `.sayall` 结尾。请使用本次提供的新版客户端。

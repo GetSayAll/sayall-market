@@ -1,0 +1,188 @@
+{
+  "format": "sayall-transfer",
+  "website": "https://sayall.app/market/",
+  "github": "https://github.com/GetSayAll/sayall-market",
+  "packageID": "com.getsayall.candidate.chrome-ten-key-windows",
+  "version": "0.1.0",
+  "exportPurpose": "share",
+  "schemaVersion": "1.0",
+  "type": "buttonProfile",
+  "profile": {
+    "id": "com.getsayall.candidate.chrome-ten-key-windows",
+    "name": "Chrome",
+    "remoteModel": "xiaomi-remote-2-pro",
+    "mode": "automatic",
+    "applicationBundleIdentifiers": [
+      "com.google.Chrome"
+    ],
+    "bindings": [
+      {
+        "controlID": "up",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "host",
+          "actionID": "pageUp"
+        }
+      },
+      {
+        "controlID": "down",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "host",
+          "actionID": "pageDown"
+        }
+      },
+      {
+        "controlID": "left",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.chrome-ten-key-windows.left"
+        }
+      },
+      {
+        "controlID": "right",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.chrome-ten-key-windows.right"
+        }
+      },
+      {
+        "controlID": "ok",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "disabled"
+        }
+      },
+      {
+        "controlID": "back",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.chrome-ten-key-windows.back"
+        }
+      },
+      {
+        "controlID": "back",
+        "gesture": "longPress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.chrome-ten-key-windows.back-reopen"
+        }
+      },
+      {
+        "controlID": "home",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.chrome-ten-key-windows.home"
+        }
+      },
+      {
+        "controlID": "volume-up",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "host",
+          "actionID": "scrollToTop"
+        }
+      },
+      {
+        "controlID": "volume-down",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "host",
+          "actionID": "scrollToBottom"
+        }
+      },
+      {
+        "controlID": "power",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.chrome-ten-key-windows.power"
+        }
+      }
+    ],
+    "holdModes": {
+      "back": "once"
+    }
+  },
+  "dependencies": {
+    "macros": [],
+    "shortcuts": [
+      {
+        "id": "com.getsayall.candidate.chrome-ten-key-windows.left",
+        "displayName": "上一个标签页",
+        "keyCode": 116,
+        "keyLabel": "PageUp",
+        "modifiers": [
+          "control"
+        ]
+      },
+      {
+        "id": "com.getsayall.candidate.chrome-ten-key-windows.right",
+        "displayName": "下一个标签页",
+        "keyCode": 121,
+        "keyLabel": "PageDown",
+        "modifiers": [
+          "control"
+        ]
+      },
+      {
+        "id": "com.getsayall.candidate.chrome-ten-key-windows.back",
+        "displayName": "新建标签页",
+        "keyCode": 17,
+        "keyLabel": "T",
+        "modifiers": [
+          "control"
+        ]
+      },
+      {
+        "id": "com.getsayall.candidate.chrome-ten-key-windows.back-reopen",
+        "displayName": "重新打开关闭的标签页",
+        "keyCode": 17,
+        "keyLabel": "T",
+        "modifiers": [
+          "control",
+          "shift"
+        ]
+      },
+      {
+        "id": "com.getsayall.candidate.chrome-ten-key-windows.home",
+        "displayName": "打开主页",
+        "keyCode": 115,
+        "keyLabel": "Home",
+        "modifiers": [
+          "option"
+        ]
+      },
+      {
+        "id": "com.getsayall.candidate.chrome-ten-key-windows.power",
+        "displayName": "关闭当前标签页",
+        "keyCode": 13,
+        "keyLabel": "W",
+        "modifiers": [
+          "control"
+        ]
+      }
+    ],
+    "focusTargets": [],
+    "applications": []
+  },
+  "requirements": {
+    "minimumRemoteMicVersion": "1.9.13",
+    "minimumReaderVersion": "1.0",
+    "capabilities": [
+      "buttonHoldModes"
+    ]
+  },
+  "extensions": {
+    "app.sayall:platform": {
+      "platform": "windows"
+    },
+    "app.sayall:windows": {
+      "preset": "chrome"
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "format": "sayall-transfer",
+  "website": "https://sayall.app/market/",
+  "github": "https://github.com/GetSayAll/sayall-market",
+  "packageID": "com.getsayall.candidate.codex-windows",
+  "version": "0.1.0",
+  "exportPurpose": "share",
+  "schemaVersion": "1.0",
+  "type": "buttonProfile",
+  "profile": {
+    "id": "com.getsayall.candidate.codex-windows",
+    "name": "Codex",
+    "remoteModel": "xiaomi-remote-2-pro",
+    "mode": "automatic",
+    "applicationBundleIdentifiers": [
+      "com.openai.codex"
+    ],
+    "bindings": [
+      {
+        "controlID": "down",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.codex-windows.down"
+        }
+      },
+      {
+        "controlID": "left",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.codex-windows.left"
+        }
+      },
+      {
+        "controlID": "right",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.codex-windows.right"
+        }
+      },
+      {
+        "controlID": "ok",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.codex-windows.ok"
+        }
+      },
+      {
+        "controlID": "back",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.codex-windows.back"
+        }
+      },
+      {
+        "controlID": "home",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "disabled"
+        }
+      },
+      {
+        "controlID": "volume-up",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "host",
+          "actionID": "pageUp"
+        }
+      },
+      {
+        "controlID": "volume-down",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "host",
+          "actionID": "pageDown"
+        }
+      },
+      {
+        "controlID": "power",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.codex-windows.power"
+        }
+      }
+    ]
+  },
+  "dependencies": {
+    "macros": [],
+    "shortcuts": [
+      {
+        "id": "com.getsayall.candidate.codex-windows.left",
+        "displayName": "侧栏上一项（近似，待验）",
+        "keyCode": 116,
+        "keyLabel": "PageUp",
+        "modifiers": [
+          "control"
+        ]
+      },
+      {
+        "id": "com.getsayall.candidate.codex-windows.right",
+        "displayName": "侧栏下一项（近似，待验）",
+        "keyCode": 121,
+        "keyLabel": "PageDown",
+        "modifiers": [
+          "control"
+        ]
+      },
+      {
+        "id": "com.getsayall.candidate.codex-windows.down",
+        "displayName": "搜索历史 prompt",
+        "keyCode": 15,
+        "keyLabel": "R",
+        "modifiers": [
+          "control"
+        ]
+      },
+      {
+        "id": "com.getsayall.candidate.codex-windows.ok",
+        "displayName": "提交 / 确认",
+        "keyCode": 36,
+        "keyLabel": "Return",
+        "modifiers": []
+      },
+      {
+        "id": "com.getsayall.candidate.codex-windows.back",
+        "displayName": "删除字符",
+        "keyCode": 51,
+        "keyLabel": "Backspace",
+        "modifiers": []
+      },
+      {
+        "id": "com.getsayall.candidate.codex-windows.power",
+        "displayName": "取消 / 关闭",
+        "keyCode": 53,
+        "keyLabel": "Escape",
+        "modifiers": []
+      }
+    ],
+    "focusTargets": [],
+    "applications": []
+  },
+  "requirements": {
+    "minimumRemoteMicVersion": "1.9.13",
+    "minimumReaderVersion": "1.0",
+    "capabilities": []
+  },
+  "extensions": {
+    "app.sayall:platform": {
+      "platform": "windows"
+    },
+    "app.sayall:windows": {
+      "preset": "chatgpt"
+    }
+  }
+}

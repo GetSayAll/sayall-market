@@ -1,0 +1,182 @@
+{
+  "format": "sayall-transfer",
+  "packageID": "com.getsayall.candidate.wps-presentation-windows",
+  "version": "0.1.0",
+  "exportPurpose": "share",
+  "schemaVersion": "1.0",
+  "type": "buttonProfile",
+  "extensions": {
+    "app.sayall:platform": {
+      "platform": "windows"
+    },
+    "app.sayall:windows": {
+      "preset": "wps"
+    }
+  },
+  "profile": {
+    "id": "com.getsayall.candidate.wps-presentation-windows",
+    "name": "WPS 演示放映",
+    "remoteModel": "xiaomi-remote-2-pro",
+    "mode": "automatic",
+    "applicationBundleIdentifiers": [
+      "com.kingsoft.wpsoffice.mac"
+    ],
+    "bindings": [
+      {
+        "controlID": "home",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "wps-presentation.home-start"
+        }
+      },
+      {
+        "controlID": "ok",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "wps-presentation.next"
+        }
+      },
+      {
+        "controlID": "up",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "wps-presentation.previous-up"
+        }
+      },
+      {
+        "controlID": "down",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "wps-presentation.next-down"
+        }
+      },
+      {
+        "controlID": "left",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "wps-presentation.previous-window"
+        }
+      },
+      {
+        "controlID": "right",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "wps-presentation.next-window"
+        }
+      },
+      {
+        "controlID": "back",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "wps-presentation.escape"
+        }
+      },
+      {
+        "controlID": "power",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "wps-presentation.black-screen"
+        }
+      },
+      {
+        "controlID": "volume-up",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "host",
+          "actionID": "volumeUp"
+        }
+      },
+      {
+        "controlID": "volume-down",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "host",
+          "actionID": "volumeDown"
+        }
+      }
+    ]
+  },
+  "dependencies": {
+    "macros": [],
+    "shortcuts": [
+      {
+        "id": "wps-presentation.home-start",
+        "displayName": "从头放映",
+        "keyCode": 96,
+        "keyLabel": "F5",
+        "modifiers": []
+      },
+      {
+        "id": "wps-presentation.next",
+        "displayName": "下一页",
+        "keyCode": 49,
+        "keyLabel": "Space",
+        "modifiers": []
+      },
+      {
+        "id": "wps-presentation.next-down",
+        "displayName": "下一页",
+        "keyCode": 125,
+        "keyLabel": "Down",
+        "modifiers": []
+      },
+      {
+        "id": "wps-presentation.previous-up",
+        "displayName": "上一页",
+        "keyCode": 126,
+        "keyLabel": "Up",
+        "modifiers": []
+      },
+      {
+        "id": "wps-presentation.escape",
+        "displayName": "结束放映",
+        "keyCode": 53,
+        "keyLabel": "Escape",
+        "modifiers": []
+      },
+      {
+        "id": "wps-presentation.black-screen",
+        "displayName": "黑屏切换",
+        "keyCode": 11,
+        "keyLabel": "B",
+        "modifiers": []
+      },
+      {
+        "id": "wps-presentation.next-window",
+        "displayName": "下一个窗口",
+        "keyCode": 48,
+        "keyLabel": "Tab",
+        "modifiers": [
+          "option"
+        ]
+      },
+      {
+        "id": "wps-presentation.previous-window",
+        "displayName": "上一个窗口",
+        "keyCode": 48,
+        "keyLabel": "Tab",
+        "modifiers": [
+          "option",
+          "shift"
+        ]
+      }
+    ],
+    "focusTargets": [],
+    "applications": []
+  },
+  "requirements": {
+    "minimumRemoteMicVersion": "1.9.13",
+    "minimumReaderVersion": "1.0",
+    "capabilities": []
+  },
+  "website": "https://sayall.app/market/",
+  "github": "https://github.com/GetSayAll/sayall-market"
+}

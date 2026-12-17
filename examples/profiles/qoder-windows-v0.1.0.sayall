@@ -1,0 +1,170 @@
+{
+  "format": "sayall-transfer",
+  "website": "https://sayall.app/market/",
+  "github": "https://github.com/GetSayAll/sayall-market",
+  "packageID": "com.getsayall.candidate.qoder-windows",
+  "version": "0.1.0",
+  "exportPurpose": "share",
+  "schemaVersion": "1.0",
+  "type": "buttonProfile",
+  "profile": {
+    "id": "com.getsayall.candidate.qoder-windows",
+    "name": "Qoder",
+    "remoteModel": "xiaomi-remote-2-pro",
+    "mode": "automatic",
+    "applicationBundleIdentifiers": [
+      "com.qoder.app"
+    ],
+    "bindings": [
+      {
+        "controlID": "up",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.qoder-windows.up"
+        }
+      },
+      {
+        "controlID": "down",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.qoder-windows.down"
+        }
+      },
+      {
+        "controlID": "left",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.qoder-windows.task-switch"
+        }
+      },
+      {
+        "controlID": "right",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.qoder-windows.task-switch"
+        }
+      },
+      {
+        "controlID": "ok",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.qoder-windows.ok"
+        }
+      },
+      {
+        "controlID": "back",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.qoder-windows.back"
+        }
+      },
+      {
+        "controlID": "home",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "disabled"
+        }
+      },
+      {
+        "controlID": "volume-up",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "host",
+          "actionID": "pageUp"
+        }
+      },
+      {
+        "controlID": "volume-down",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "host",
+          "actionID": "pageDown"
+        }
+      },
+      {
+        "controlID": "power",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.qoder-windows.power"
+        }
+      }
+    ]
+  },
+  "dependencies": {
+    "macros": [],
+    "shortcuts": [
+      {
+        "id": "com.getsayall.candidate.qoder-windows.up",
+        "displayName": "运行中插话",
+        "keyCode": 36,
+        "keyLabel": "Return",
+        "modifiers": [
+          "control"
+        ]
+      },
+      {
+        "id": "com.getsayall.candidate.qoder-windows.task-switch",
+        "displayName": "切换任务",
+        "keyCode": 5,
+        "keyLabel": "G",
+        "modifiers": [
+          "control"
+        ]
+      },
+      {
+        "id": "com.getsayall.candidate.qoder-windows.down",
+        "displayName": "搜索当前任务",
+        "keyCode": 3,
+        "keyLabel": "F",
+        "modifiers": [
+          "control"
+        ]
+      },
+      {
+        "id": "com.getsayall.candidate.qoder-windows.ok",
+        "displayName": "回车 / 确认",
+        "keyCode": 36,
+        "keyLabel": "Return",
+        "modifiers": []
+      },
+      {
+        "id": "com.getsayall.candidate.qoder-windows.back",
+        "displayName": "删除字符",
+        "keyCode": 51,
+        "keyLabel": "Backspace",
+        "modifiers": []
+      },
+      {
+        "id": "com.getsayall.candidate.qoder-windows.power",
+        "displayName": "新任务",
+        "keyCode": 45,
+        "keyLabel": "N",
+        "modifiers": [
+          "control"
+        ]
+      }
+    ],
+    "focusTargets": [],
+    "applications": []
+  },
+  "requirements": {
+    "minimumRemoteMicVersion": "1.9.13",
+    "minimumReaderVersion": "1.0",
+    "capabilities": []
+  },
+  "extensions": {
+    "app.sayall:platform": {
+      "platform": "windows"
+    },
+    "app.sayall:windows": {
+      "preset": "qoder"
+    }
+  }
+}

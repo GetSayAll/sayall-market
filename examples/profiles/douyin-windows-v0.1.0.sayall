@@ -1,0 +1,171 @@
+{
+  "format": "sayall-transfer",
+  "website": "https://sayall.app/market/",
+  "github": "https://github.com/GetSayAll/sayall-market",
+  "packageID": "com.getsayall.candidate.douyin-windows",
+  "version": "0.1.0",
+  "exportPurpose": "share",
+  "schemaVersion": "1.0",
+  "type": "buttonProfile",
+  "profile": {
+    "id": "com.getsayall.candidate.douyin-windows",
+    "name": "抖音",
+    "remoteModel": "xiaomi-remote-2-pro",
+    "mode": "automatic",
+    "applicationBundleIdentifiers": [
+      "com.bytedance.douyin.desktop"
+    ],
+    "bindings": [
+      {
+        "controlID": "up",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.douyin-windows.up"
+        }
+      },
+      {
+        "controlID": "down",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.douyin-windows.down"
+        }
+      },
+      {
+        "controlID": "left",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.douyin-windows.left"
+        }
+      },
+      {
+        "controlID": "right",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.douyin-windows.right"
+        }
+      },
+      {
+        "controlID": "ok",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.douyin-windows.ok"
+        }
+      },
+      {
+        "controlID": "back",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.douyin-windows.back"
+        }
+      },
+      {
+        "controlID": "home",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "disabled"
+        }
+      },
+      {
+        "controlID": "volume-up",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "host",
+          "actionID": "volumeUp"
+        }
+      },
+      {
+        "controlID": "volume-down",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "host",
+          "actionID": "volumeDown"
+        }
+      },
+      {
+        "controlID": "power",
+        "gesture": "singlePress",
+        "target": {
+          "kind": "shortcut",
+          "referenceID": "com.getsayall.candidate.douyin-windows.power"
+        }
+      }
+    ]
+  },
+  "dependencies": {
+    "macros": [],
+    "shortcuts": [
+      {
+        "id": "com.getsayall.candidate.douyin-windows.up",
+        "displayName": "上一条视频",
+        "keyCode": 126,
+        "keyLabel": "Up",
+        "modifiers": []
+      },
+      {
+        "id": "com.getsayall.candidate.douyin-windows.down",
+        "displayName": "下一条视频",
+        "keyCode": 125,
+        "keyLabel": "Down",
+        "modifiers": []
+      },
+      {
+        "id": "com.getsayall.candidate.douyin-windows.left",
+        "displayName": "视频后退",
+        "keyCode": 123,
+        "keyLabel": "Left",
+        "modifiers": []
+      },
+      {
+        "id": "com.getsayall.candidate.douyin-windows.right",
+        "displayName": "视频快进",
+        "keyCode": 124,
+        "keyLabel": "Right",
+        "modifiers": []
+      },
+      {
+        "id": "com.getsayall.candidate.douyin-windows.ok",
+        "displayName": "播放 / 暂停",
+        "keyCode": 49,
+        "keyLabel": "Space",
+        "modifiers": []
+      },
+      {
+        "id": "com.getsayall.candidate.douyin-windows.back",
+        "displayName": "退出全屏",
+        "keyCode": 53,
+        "keyLabel": "Escape",
+        "modifiers": []
+      },
+      {
+        "id": "com.getsayall.candidate.douyin-windows.power",
+        "displayName": "关闭当前页（待验）",
+        "keyCode": 12,
+        "keyLabel": "Q",
+        "modifiers": [
+          "shift"
+        ]
+      }
+    ],
+    "focusTargets": [],
+    "applications": []
+  },
+  "requirements": {
+    "minimumRemoteMicVersion": "1.9.13",
+    "minimumReaderVersion": "1.0",
+    "capabilities": []
+  },
+  "extensions": {
+    "app.sayall:platform": {
+      "platform": "windows"
+    },
+    "app.sayall:windows": {
+      "preset": "douyin"
+    }
+  }
+}
